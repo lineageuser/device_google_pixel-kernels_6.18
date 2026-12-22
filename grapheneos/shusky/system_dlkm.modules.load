@@ -50,11 +50,6 @@ kernel/drivers/bluetooth/btsdio.ko
 kernel/drivers/bluetooth/btbcm.ko
 kernel/drivers/bluetooth/btqca.ko
 kernel/drivers/thunderbolt/thunderbolt.ko
-kernel/drivers/hwtracing/coresight/coresight.ko
-kernel/drivers/hwtracing/coresight/coresight-funnel.ko
-kernel/drivers/hwtracing/coresight/coresight-replicator.ko
-kernel/drivers/hwtracing/coresight/coresight-etm4x.ko
-kernel/drivers/hwtracing/coresight/coresight-trbe.ko
 kernel/drivers/gnss/gnss.ko
 kernel/net/8021q/8021q.ko
 kernel/net/vmw_vsock/vmw_vsock_virtio_transport.ko
